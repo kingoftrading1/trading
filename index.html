@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>موقع التداول والأسهم - تعلم واحترف</title>
+
+  <!-- خطوط Google -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet" />
+
+  <!-- أيقونات Google Material -->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- خلفية مع طبقة تراكب -->
+  <div class="background-container"></div>
+
+  <!-- شريط التنقل -->
+  <header class="header-navbar">
+    <nav class="nav-container">
+      <ul class="nav-list">
+        <li><button class="nav-btn active" data-page="home">الصفحة الرئيسية</button></li>
+        <li><button class="nav-btn" data-page="candles">أمثلة الشموع</button></li>
+        <li><button class="nav-btn" data-page="tricks">حيل التداول</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- المحتوى الرئيسي -->
+  <main class="main-content">
+
+    <!-- الصفحة الرئيسية -->
+    <section id="home" class="page active">
+
+      <div class="slider-wrapper">
+        <div class="slider">
+          <div class="slide active" style="background-image: url('https://i.imgur.com/IBcbeaD.jpeg')">
+            <div class="caption">مراقبة تحركات السوق بوضوح</div>
+          </div>
+          <div class="slide" style="background-image: url('https://i.imgur.com/n8SF2Sx.jpeg')">
+            <div class="caption">التحليل الفني لفهم الأسعار</div>
+          </div>
+          <div class="slide" style="background-image: url('https://i.imgur.com/WPLIEwz.jpeg')">
+            <div class="caption">فرص تداول مميزة ومربحة</div>
+          </div>
+          <div class="slide" style="background-image: url('https://i.imgur.com/SkZHcqS.jpeg')">
+            <div class="caption">تعلم الشموع اليابانية بعمق</div>
+          </div>
+        </div>
+      </div>
+
+      <article class="intro-text rich-content">
+        <h1>ما هو التداول؟ ولماذا هو مهم؟</h1>
+        <p>
+          التداول هو عملية شراء وبيع الأصول المالية مثل الأسهم والعملات والسلع بهدف تحقيق أرباح من تغير أسعارها.  
+          يتيح التداول فرصًا للمستثمرين والمضاربين للاستفادة من تقلبات السوق اليومية أو الطويلة الأمد.
+        </p>
+        <p>
+          <strong>أنواع التداول:</strong>
+          <ul>
+            <li>التداول اليومي (Day Trading): يتم خلال نفس يوم التداول، حيث يتم فتح وإغلاق المراكز خلال ساعات.</li>
+            <li>التداول المتأرجح (Swing Trading): يستهدف تحركات الأسعار خلال أيام أو أسابيع.</li>
+            <li>التداول طويل الأمد (Position Trading): يعتمد على التحليل الأساسي والاتجاهات الكبيرة.</li>
+          </ul>
+        </p>
+        <p>
+          <strong>الشموع اليابانية:</strong> هي أداة تحليليّة تمكّن المتداول من قراءة تحركات الأسعار بصريًا عبر رسوم بيانية تشبه الشموع، كل شمعة تمثل فترة زمنية معينة.  
+          تساعد في تحديد اتجاه السوق، نقاط الدخول والخروج، ونمط السعر.
+        </p>
+        <p>
+          من خلال موقعنا ستتعمق في فهم هذه المفاهيم، وتكتسب مهارات تساعدك على اتخاذ قرارات تداول ناجحة.
+        </p>
+      </article>
+    </section>
+
+    <!-- صفحة أمثلة الشموع -->
+    <section id="candles" class="page">
+
+      <h2>أمثلة الشموع اليابانية</h2>
+      <p class="section-desc">اضغط على أي صورة لتكبيرها وقراءة الشرح بوضوح.</p>
+
+      <div class="candles-grid">
+        <div class="candle-card" tabindex="0" role="button" aria-pressed="false" aria-label="شمعة المطرقة، انقر للتكبير">
+          <img src="https://i.imgur.com/v0KjfLe.jpeg" alt="شمعة المطرقة" />
+          <h3>شمعة المطرقة</h3>
+          <p>شمعة تدل على احتمال انعكاس صعودي بعد انخفاض حاد في السعر.</p>
+        </div>
+        <div class="candle-card" tabindex="0" role="button" aria-pressed="false" aria-label="شمعة الدوجي، انقر للتكبير">
+          <img src="https://i.imgur.com/vuAZmRr.jpeg" alt="شمعة الدوجي" />
+          <h3>شمعة الدوجي</h3>
+          <p>تعبر عن حالة تردد في السوق وتعكس تعادل بين قوى الشراء والبيع.</p>
+        </div>
+        <div class="candle-card" tabindex="0" role="button" aria-pressed="false" aria-label="شمعة الابتلاع، انقر للتكبير">
+          <img src="https://i.imgur.com/zxWsRCo.jpeg" alt="شمعة الابتلاع" />
+          <h3>شمعة الابتلاع</h3>
+          <p>تشير إلى انقلاب الاتجاه وتحمل دلالة قوية على تغير الزخم.</p>
+        </div>
+        <div class="candle-card" tabindex="0" role="button" aria-pressed="false" aria-label="شمعة النجمة المسائية، انقر للتكبير">
+          <img src="https://i.imgur.com/m126DHG.jpeg" alt="شمعة النجمة المسائية" />
+          <h3>شمعة النجمة المسائية</h3>
+          <p>تدل على احتمالية بداية اتجاه هابط في السوق.</p>
+        </div>
+      </div>
+
+      <!-- نافذة التكبير (Lightbox) -->
+      <div id="lightbox" aria-modal="true" role="dialog" tabindex="-1" hidden>
+        <button id="lightbox-close" aria-label="إغلاق نافذة الصورة">&times;</button>
+        <img id="lightbox-img" src="" alt="صورة مكبرة" />
+        <p id="lightbox-caption"></p>
+      </div>
+    </section>
+
+    <!-- صفحة حيل التداول -->
+    <section id="tricks" class="page">
+      <h2>حيل ونصائح في التداول</h2>
+
+      <article class="tricks-content rich-content">
+        <h3>متى تبيع؟</h3>
+        <p>
+          أفضل وقت للبيع هو عند ظهور إشارات انعكاس سلبية في الشموع اليابانية مثل شموع الابتلاع الهابط أو وجود أخبار اقتصادية سلبية تؤثر على الأسهم التي تملكها.
+        </p>
+
+        <h3>متى تشتري؟</h3>
+        <p>
+          شراء الأسهم يكون عند وجود دعم قوي للسعر، ونماذج شموع صعودية مثل المطرقة الصاعدة أو الابتلاع الصاعد، بالإضافة إلى وجود أخبار إيجابية تحفز السوق.
+        </p>
+
+        <h3>نصائح هامة:</h3>
+        <ul>
+          <li>لا تعتمد على مؤشر أو أداة واحدة فقط، استخدم عدة أدوات تحليل.</li>
+          <li>تحكم في عواطفك وتجنب التداول بناءً على الشائعات.</li>
+          <li>ضع خطة تداول واضحة وحدد نقاط الدخول والخروج مسبقًا.</li>
+          <li>ابدأ برأس مال صغير وزد تدريجيًا مع زيادة خبرتك.</li>
+          <li>تابع الأخبار الاقتصادية والسياسية لأنها تؤثر بشكل مباشر على الأسواق.</li>
+        </ul>
+
+        <button class="read-more-btn" aria-expanded="false" aria-controls="extra-tips">اقرأ المزيد</button>
+        <div id="extra-tips" class="extra-content" hidden>
+          <h4>نصائح إضافية للنجاح في التداول</h4>
+          <p>
+            - تعلم إدارة المخاطر وحجم الصفقات.<br/>
+            - استثمر في تطوير مهاراتك التعليمية باستمرار.<br/>
+            - لا تغامر بأموال تحتاجها للمعيشة.<br/>
+            - استخدم حساب تجريبي لاختبار استراتيجياتك قبل التطبيق الحقيقي.
+          </p>
+        </div>
+      </article>
+    </section>
+
+  </main>
+
+  <!-- الفوتر -->
+  <footer class="footer">
+    <p>حقوق النشر &copy; 2025 موقع التداول والأسهم. جميع الحقوق محفوظة.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,484 @@
+/* -------------- إعدادات أساسية ---------------- */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Cairo', sans-serif;
+}
+
+body, html {
+  height: 100%;
+  background: url('https://i.imgur.com/0zFg6HE.jpeg') no-repeat center center fixed;
+  background-size: cover;
+  position: relative;
+  color: #f0f0f0;
+  scroll-behavior: smooth;
+  line-height: 1.6;
+}
+
+.background-container {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.65);
+  z-index: -1;
+}
+
+/* -------------- شريط التنقل ---------------- */
+
+.header-navbar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  background: rgba(15, 32, 70, 0.7);
+  backdrop-filter: saturate(180%) blur(12px);
+  box-shadow: 0 2px 12px rgba(0,0,0,0.7);
+  z-index: 9999;
+  padding: 12px 25px;
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  justify-content: flex-start;
+  gap: 18px;
+}
+
+.nav-btn {
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  padding: 12px 28px;
+  border-radius: 30px;
+  color: #c0d7ff;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.35s ease;
+  box-shadow: 0 0 8px transparent;
+  user-select: none;
+  font-size: 1rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  filter: drop-shadow(0 0 0 transparent);
+}
+
+.nav-btn:hover {
+  background: rgba(0, 126, 255, 0.4);
+  color: #aaddff;
+  box-shadow: 0 0 15px #00a0ffcc;
+  filter: drop-shadow(0 0 8px #00a0ffaa);
+}
+
+.nav-btn.active {
+  background: #007bff;
+  color: #e0eaff;
+  box-shadow: 0 0 22px #00aaffdd;
+  filter: drop-shadow(0 0 15px #00aaffdd);
+  cursor: default;
+}
+
+.nav-btn:focus {
+  outline: none;
+  box-shadow: 0 0 25px #00b0ff;
+}
+
+/* -------------- المحتوى الرئيسي ---------------- */
+
+.main-content {
+  padding: 120px 25px 80px;
+  max-width: 1100px;
+  margin: 0 auto;
+  min-height: calc(100vh - 200px);
+  position: relative;
+}
+
+/* إخفاء الصفحات غير النشطة */
+.page {
+  display: none;
+  animation: fadeInScale 0.7s ease forwards;
+}
+
+.page.active {
+  display: block;
+}
+
+/* -------------- السلايدر المتقدم ---------------- */
+
+.slider-wrapper {
+  position: relative;
+  width: 100%;
+  max-height: 360px;
+  overflow: hidden;
+  border-radius: 20px;
+  box-shadow: 0 0 28px rgba(0, 128, 255, 0.55);
+  margin-bottom: 35px;
+}
+
+.slider {
+  position: relative;
+  height: 360px;
+}
+
+.slide {
+  position: absolute;
+  width: 100%;
+  height: 360px;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transition: opacity 1.3s ease;
+  border-radius: 20px;
+  display: flex;
+  align-items: flex-end;
+  padding: 25px 40px;
+  color: #d3e6ffcc;
+  font-size: 1.35rem;
+  font-weight: 600;
+  text-shadow: 0 0 15px rgba(0,0,0,0.8);
+}
+
+.slide.active {
+  opacity: 1;
+}
+
+/* Caption */
+.caption {
+  background: rgba(0, 0, 0, 0.4);
+  padding: 10px 18px;
+  border-radius: 12px;
+  max-width: 400px;
+  font-family: 'Cairo', sans-serif;
+  letter-spacing: 0.04em;
+}
+
+/* -------------- محتوى الصفحة الرئيسية ---------------- */
+
+.intro-text {
+  background: rgba(10, 25, 60, 0.7);
+  padding: 28px 35px;
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(0, 120, 255, 0.6);
+  color: #cce6ffdd;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  user-select: text;
+}
+
+.intro-text h1 {
+  margin-bottom: 22px;
+  font-size: 2.4rem;
+  color: #66b2ff;
+  text-shadow: 0 0 20px #3399ffcc;
+}
+
+.intro-text ul {
+  margin-top: 15px;
+  list-style-type: disc;
+  margin-right: 20px;
+}
+
+.intro-text ul li {
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+
+/* -------------- صفحة أمثلة الشموع ---------------- */
+
+.section-desc {
+  margin: 10px 0 20px;
+  font-size: 1rem;
+  color: #a3c7ffcc;
+  font-style: italic;
+  text-align: center;
+  user-select: none;
+}
+
+.candles-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+  gap: 28px;
+  margin-top: 15px;
+  padding-bottom: 40px;
+}
+
+.candle-card {
+  background: rgba(8, 20, 55, 0.8);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 0 30px #004da1cc;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  color: #c0dfff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 18px;
+  user-select: none;
+  border: 2px solid transparent;
+}
+
+.candle-card:focus,
+.candle-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 40px #007fffcc;
+  border-color: #007fffdd;
+  outline: none;
+}
+
+.candle-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  background: linear-gradient(135deg, #001f4d, #003366);
+  border-bottom: 2px solid #007affaa;
+  border-radius: 0 0 20px 20px;
+  padding: 15px;
+  pointer-events: none; /* لمنع تداخل النقر مع البطاقة */
+}
+
+.candle-card h3 {
+  margin: 18px 0 6px;
+  color: #66b9ff;
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-shadow: 0 0 10px #3399ffbb;
+}
+
+.candle-card p {
+  font-size: 1rem;
+  padding: 0 20px;
+  text-align: center;
+  color: #d0e4ffcc;
+  user-select: text;
+}
+
+/* -------------- نافذة التكبير (Lightbox) ---------------- */
+
+#lightbox {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.9);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+  z-index: 10000;
+  cursor: zoom-out;
+  transition: opacity 0.4s ease;
+}
+
+#lightbox[hidden] {
+  display: none;
+}
+
+#lightbox img {
+  max-width: 90vw;
+  max-height: 80vh;
+  border-radius: 15px;
+  box-shadow: 0 0 40px #3399ffcc;
+  user-select: none;
+}
+
+#lightbox-caption {
+  margin-top: 18px;
+  color: #aacaffdd;
+  font-size: 1.2rem;
+  max-width: 90vw;
+  text-align: center;
+  font-weight: 600;
+  text-shadow: 0 0 12px #66b9ffbb;
+}
+
+#lightbox-close {
+  position: absolute;
+  top: 20px;
+  left: 25px;
+  background: transparent;
+  border: none;
+  font-size: 3rem;
+  color: #aacaffcc;
+  cursor: pointer;
+  transition: color 0.3s ease;
+  user-select: none;
+}
+
+#lightbox-close:hover {
+  color: #66b9ff;
+}
+
+/* -------------- صفحة حيل التداول ---------------- */
+
+.tricks-content {
+  background: rgba(12, 28, 60, 0.8);
+  border-radius: 20px;
+  padding: 30px 40px;
+  box-shadow: 0 0 32px #0080ffcc;
+  color: #c8dfff;
+  font-size: 1.1rem;
+  line-height: 1.9;
+  user-select: text;
+  max-width: 900px;
+  margin: 0 auto 50px;
+  position: relative;
+}
+
+.tricks-content h3 {
+  color: #7ecbff;
+  margin-top: 28px;
+  font-size: 1.7rem;
+  text-shadow: 0 0 18px #3ba4ffcc;
+}
+
+.tricks-content ul {
+  margin-top: 16px;
+  list-style-type: disc;
+  margin-right: 25px;
+}
+
+.tricks-content li {
+  margin-bottom: 11px;
+  font-size: 1.05rem;
+}
+
+.read-more-btn {
+  display: inline-block;
+  margin-top: 22px;
+  background: #005acc;
+  border: none;
+  color: #e0eaff;
+  padding: 14px 28px;
+  border-radius: 40px;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 0 18px #004bb5cc;
+  transition: background-color 0.35s ease, box-shadow 0.35s ease;
+  user-select: none;
+}
+
+.read-more-btn:hover,
+.read-more-btn:focus {
+  background: #0080ff;
+  box-shadow: 0 0 26px #3399ffcc;
+  outline: none;
+}
+
+.extra-content {
+  margin-top: 20px;
+  background: #003366dd;
+  padding: 18px 25px;
+  border-radius: 18px;
+  font-size: 1rem;
+  color: #b8d7ffdd;
+  line-height: 1.6;
+  user-select: text;
+}
+
+/* -------------- الفوتر ---------------- */
+
+.footer {
+  text-align: center;
+  padding: 16px 15px;
+  font-size: 0.9rem;
+  color: #9db7d5;
+  background: rgba(18, 36, 70, 0.85);
+  position: fixed;
+  bottom: 0; left: 0; right: 0;
+  box-shadow: 0 -2px 12px rgba(0,0,0,0.7);
+  user-select: none;
+  z-index: 1000;
+}
+
+/* -------------- تأثيرات عامة ---------------- */
+
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* -------------- تجاوب الأجهزة الصغيرة ---------------- */
+
+@media (max-width: 900px) {
+  .nav-list {
+    justify-content: center;
+  }
+
+  .nav-btn {
+    padding: 10px 20px;
+    font-size: 0.95rem;
+  }
+
+  .intro-text h1 {
+    font-size: 2rem;
+  }
+
+  .slider-wrapper {
+    max-height: 280px;
+  }
+
+  .slide {
+    height: 280px;
+    padding: 18px 25px;
+    font-size: 1.15rem;
+  }
+
+  .candles-grid {
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  }
+
+  .candle-card img {
+    height: 150px;
+  }
+
+  .tricks-content {
+    padding: 25px 20px;
+    font-size: 1rem;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav-btn {
+    padding: 8px 14px;
+    font-size: 0.85rem;
+  }
+
+  .intro-text p,
+  .intro-text ul li,
+  .tricks-content p,
+  .tricks-content li {
+    font-size: 0.9rem;
+  }
+
+  .read-more-btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .candles-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .candle-card img {
+    height: 130px;
+  }
+
+  .slider-wrapper {
+    max-height: 220px;
+  }
+
+  .slide {
+    height: 220px;
+    font-size: 1rem;
+  }
+}
